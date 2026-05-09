@@ -1,0 +1,115 @@
+import { SavedCard, PaymentMethod, Transaction } from '../types';
+
+export const mockSavedCards: SavedCard[] = [
+  {
+    id: '1',
+    last4: '4242',
+    brand: 'visa',
+    expiryMonth: '12',
+    expiryYear: '2026',
+    isDefault: true,
+    cardholderName: 'John Doe',
+  },
+  {
+    id: '2',
+    last4: '5555',
+    brand: 'mastercard',
+    expiryMonth: '08',
+    expiryYear: '2025',
+    isDefault: false,
+    cardholderName: 'John Doe',
+  },
+  {
+    id: '3',
+    last4: '3782',
+    brand: 'amex',
+    expiryMonth: '03',
+    expiryYear: '2027',
+    isDefault: false,
+    cardholderName: 'John Doe',
+  },
+];
+
+export const mockPaymentMethods: PaymentMethod[] = [
+  {
+    id: 'card',
+    type: 'card',
+    name: 'Credit/Debit Card',
+    icon: 'CreditCard',
+    description: 'Pay with Visa, Mastercard, or Amex',
+  },
+  {
+    id: 'paypal',
+    type: 'paypal',
+    name: 'PayPal',
+    icon: 'Wallet',
+    description: 'Fast and secure payment',
+  },
+  {
+    id: 'bank',
+    type: 'bank_transfer',
+    name: 'Bank Transfer',
+    icon: 'Building',
+    description: 'Direct bank transfer',
+  },
+  {
+    id: 'wallet',
+    type: 'wallet',
+    name: 'Wallet Balance',
+    icon: 'Wallet2',
+    description: 'Use your wallet balance',
+  },
+];
+
+export const mockTransactions: Transaction[] = [
+  {
+    id: '1',
+    type: 'payment',
+    amount: 299.99,
+    currency: 'USD',
+    status: 'completed',
+    description: 'Course purchase - Advanced React',
+    date: '2024-12-28T10:30:00Z',
+    paymentMethod: 'Visa •••• 4242',
+  },
+  {
+    id: '2',
+    type: 'deposit',
+    amount: 500.00,
+    currency: 'USD',
+    status: 'completed',
+    description: 'Added funds to wallet',
+    date: '2024-12-27T14:15:00Z',
+    paymentMethod: 'Bank Transfer',
+  },
+  {
+    id: '3',
+    type: 'withdrawal',
+    amount: 150.00,
+    currency: 'USD',
+    status: 'pending',
+    description: 'Withdrawal to bank account',
+    date: '2024-12-26T09:00:00Z',
+    paymentMethod: 'Bank Transfer',
+  },
+  {
+    id: '4',
+    type: 'refund',
+    amount: 49.99,
+    currency: 'USD',
+    status: 'completed',
+    description: 'Refund - Cancelled order',
+    date: '2024-12-25T16:45:00Z',
+    paymentMethod: 'Original payment method',
+  },
+  {
+    id: '5',
+    type: 'payment',
+    amount: 1299.00,
+    currency: 'USD',
+    status: 'failed',
+    description: 'Premium subscription',
+    date: '2024-12-24T11:20:00Z',
+    paymentMethod: 'Mastercard •••• 5555',
+  },
+];
